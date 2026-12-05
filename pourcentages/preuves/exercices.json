@@ -1,0 +1,332 @@
+[
+  {
+    "n": "1",
+    "bloc": "Prendre un pourcentage",
+    "enonce": "Calculer 30 % de 70.",
+    "reponse": "21",
+    "valeur": "21",
+    "etapes": {
+      "10 % de 70": "7",
+      "3 × 7": "21",
+      "piège 70 ÷ 30": "7/3"
+    },
+    "pieges": [
+      {
+        "erreur": "croire que 30 % revient à diviser par 30 : 70 ÷ 30",
+        "resultat": "environ 2,3"
+      }
+    ]
+  },
+  {
+    "n": "2",
+    "bloc": "Prendre un pourcentage",
+    "enonce": "Calculer 12 % de 250.",
+    "reponse": "30",
+    "valeur": "30",
+    "etapes": {
+      "10 % de 250": "25",
+      "1 % de 250": "2,5",
+      "2 % de 250": "5",
+      "25 + 5": "30",
+      "le quart de 250": "62,5",
+      "piège 1 % = 25": "75"
+    },
+    "pieges": [
+      {
+        "erreur": "prendre 1 % = 25 (diviser par 10 au lieu de 100)",
+        "resultat": "75"
+      }
+    ]
+  },
+  {
+    "n": "3",
+    "bloc": "Prendre un pourcentage",
+    "enonce": "Calculer 16 % de 25.",
+    "reponse": "4",
+    "valeur": "4",
+    "etapes": {
+      "25 % de 16 = le quart de 16": "4",
+      "piège 16 × 25": "400"
+    },
+    "pieges": [
+      {
+        "erreur": "calculer 16 × 25 et oublier de diviser par 100",
+        "resultat": "400"
+      }
+    ]
+  },
+  {
+    "n": "4",
+    "bloc": "Prendre un pourcentage",
+    "enonce": "Dans une classe de 24 élèves, 18 font du sport en club. Quel pourcentage de la classe cela représente-t-il ?",
+    "reponse": "75 %",
+    "valeur": "0,75",
+    "etapes": {
+      "18 ÷ 24": "0,75",
+      "simplifier par": "6",
+      "fraction simplifiée": "3/4",
+      "en pourcentage": "75",
+      "piège 24 ÷ 18 en %": "environ 133,3 %"
+    },
+    "pieges": [
+      {
+        "erreur": "diviser dans le mauvais sens : 24 ÷ 18",
+        "resultat": "environ 133,3 %"
+      }
+    ]
+  },
+  {
+    "n": "5",
+    "bloc": "Coefficient multiplicateur",
+    "enonce": "a) Coefficient d'une baisse de 35 % ? b) D'une hausse de 4 % ? c) Multiplier par 1,3 : quelle évolution ? d) Multiplier par 0,92 ?",
+    "reponse": "a) 0,65 ; b) 1,04 ; c) +30 % ; d) −8 %",
+    "valeur": [
+      "0,65",
+      "1,04",
+      "0,3",
+      "−0,08"
+    ],
+    "etapes": {
+      "1 − 0,35": "0,65",
+      "1 + 0,04": "1,04",
+      "1,3 − 1": "0,3",
+      "0,92 − 1": "−0,08",
+      "piège 1,4 : évolution": "+40 %"
+    },
+    "pieges": [
+      {
+        "erreur": "baisse de 35 % : prendre 0,35",
+        "resultat": "0,35"
+      },
+      {
+        "erreur": "hausse de 4 % : prendre 1,4",
+        "resultat": "1,4"
+      }
+    ]
+  },
+  {
+    "n": "6",
+    "bloc": "Coefficient multiplicateur",
+    "enonce": "Un jean à 60 € est soldé à −25 %. Quel est son prix soldé ?",
+    "reponse": "45 €",
+    "valeur": "45",
+    "etapes": {
+      "coefficient": "0,75",
+      "le quart de 60": "15",
+      "60 − 15": "45",
+      "60 × 0,75": "45"
+    },
+    "pieges": [
+      {
+        "erreur": "donner la remise au lieu du prix : 60 × 0,25",
+        "resultat": "15 €"
+      }
+    ]
+  },
+  {
+    "n": "7",
+    "bloc": "Coefficient multiplicateur",
+    "enonce": "Un abonnement passe de 50 € à 40 € par mois. Quel est le taux d'évolution ?",
+    "reponse": "−20 %",
+    "valeur": "−0,2",
+    "etapes": {
+      "40 − 50": "−10",
+      "−10 ÷ 50": "−0,2",
+      "vérif 50 × 0,8": "40",
+      "piège −10 ÷ 40": "−0,25"
+    },
+    "pieges": [
+      {
+        "erreur": "diviser par la valeur d'arrivée : −10 ÷ 40",
+        "resultat": "−25 %"
+      }
+    ]
+  },
+  {
+    "n": "8",
+    "bloc": "Coefficient multiplicateur",
+    "enonce": "Après une hausse de 20 %, un livre coûte 54 €. Quel était son prix avant la hausse ?",
+    "reponse": "45 €",
+    "valeur": "45",
+    "etapes": {
+      "coefficient": "1,2",
+      "54 ÷ 12": "4,5",
+      "× 10": "45",
+      "20 % de 45": "9",
+      "45 + 9": "54",
+      "piège 54 × 0,8": "43,2"
+    },
+    "pieges": [
+      {
+        "erreur": "redescendre de 20 % : 54 × 0,8",
+        "resultat": "43,20 €"
+      }
+    ]
+  },
+  {
+    "n": "9",
+    "bloc": "Évolutions successives",
+    "enonce": "Un article est soldé à −30 %, puis le prix soldé baisse encore de 20 % en caisse. Quelle est la baisse totale ?",
+    "reponse": "−44 %",
+    "valeur": "−0,44",
+    "etapes": {
+      "0,7 × 0,8": "0,56",
+      "7 × 8": "56",
+      "coefficient 1 en fraction": "7/10",
+      "coefficient 2 en fraction": "4/5",
+      "montant de l'évolution 1 sur 100 €": "−30",
+      "prix sur 100 € après l'évolution 1": "70",
+      "montant de l'évolution 2 sur 100 €": "−14",
+      "prix sur 100 € après l'évolution 2": "56",
+      "piège somme des taux": "−0,5"
+    },
+    "pieges": [
+      {
+        "erreur": "additionner les taux : −30 % − 20 %",
+        "resultat": "−50 %"
+      }
+    ]
+  },
+  {
+    "n": "10",
+    "bloc": "Évolutions successives",
+    "enonce": "Un loyer augmente de 10 % deux années de suite. Quelle est la hausse totale ?",
+    "reponse": "+21 %",
+    "valeur": "0,21",
+    "etapes": {
+      "1,1 × 1,1": "1,21",
+      "11 × 11": "121",
+      "coefficient 1 en fraction": "11/10",
+      "coefficient 2 en fraction": "11/10",
+      "montant de l'évolution 1 sur 100 €": "10",
+      "prix sur 100 € après l'évolution 1": "110",
+      "montant de l'évolution 2 sur 100 €": "11",
+      "prix sur 100 € après l'évolution 2": "121",
+      "piège somme des taux": "0,2"
+    },
+    "pieges": [
+      {
+        "erreur": "additionner les taux : +10 % + 10 %",
+        "resultat": "+20 %"
+      }
+    ]
+  },
+  {
+    "n": "11",
+    "bloc": "Évolutions successives",
+    "enonce": "Une action monte de 50 %, puis baisse de 40 %. Quelle est l'évolution globale ?",
+    "reponse": "−10 %",
+    "valeur": "−0,1",
+    "etapes": {
+      "1,5 × 0,6": "0,9",
+      "15 × 6": "90",
+      "coefficient 1 en fraction": "3/2",
+      "coefficient 2 en fraction": "3/5",
+      "montant de l'évolution 1 sur 100 €": "50",
+      "prix sur 100 € après l'évolution 1": "150",
+      "montant de l'évolution 2 sur 100 €": "−60",
+      "prix sur 100 € après l'évolution 2": "90",
+      "piège somme des taux": "0,1"
+    },
+    "pieges": [
+      {
+        "erreur": "additionner les taux : +50 % − 40 %",
+        "resultat": "+10 %"
+      }
+    ]
+  },
+  {
+    "n": "12",
+    "bloc": "Évolutions successives",
+    "enonce": "Un prix augmente de 25 %, puis baisse de 20 %. Quelle est l'évolution globale ?",
+    "reponse": "0 %",
+    "valeur": "0",
+    "etapes": {
+      "1,25 × 0,8": "1",
+      "coefficient 1 en fraction": "5/4",
+      "coefficient 2 en fraction": "4/5",
+      "montant de l'évolution 1 sur 100 €": "25",
+      "prix sur 100 € après l'évolution 1": "125",
+      "montant de l'évolution 2 sur 100 €": "−25",
+      "prix sur 100 € après l'évolution 2": "100",
+      "piège somme des taux": "0,05"
+    },
+    "pieges": [
+      {
+        "erreur": "additionner les taux : +25 % − 20 %",
+        "resultat": "+5 %"
+      }
+    ]
+  },
+  {
+    "n": "13",
+    "bloc": "Évolution réciproque",
+    "enonce": "Un prix augmente de 60 %. Quelle baisse faut-il appliquer pour revenir au prix de départ ?",
+    "reponse": "−37,5 %",
+    "valeur": "−0,375",
+    "etapes": {
+      "coefficient": "1,6",
+      "1 ÷ coefficient": "0,625",
+      "prix sur 100 € après +60 %": "160",
+      "écart à combler sur 100 €": "−60",
+      "−60 ÷ 160": "−0,375",
+      "160 × 0,625": "100",
+      "10/16 simplifié": "5/8",
+      "piège −60 % sur 160": "−96",
+      "piège : prix sur 100 € après l'aller-retour au même taux": "64"
+    },
+    "pieges": [
+      {
+        "erreur": "prendre le même taux dans l'autre sens : −60 %",
+        "resultat": "64 € au lieu de 100 €"
+      }
+    ]
+  },
+  {
+    "n": "14",
+    "bloc": "Évolution réciproque",
+    "enonce": "Un prix baisse de 50 %. Quelle hausse faut-il pour revenir au prix de départ ?",
+    "reponse": "+100 %",
+    "valeur": "1",
+    "etapes": {
+      "coefficient": "0,5",
+      "1 ÷ coefficient": "2",
+      "prix sur 100 € après −50 %": "50",
+      "écart à combler sur 100 €": "50",
+      "50 ÷ 50": "1",
+      "50 × 2": "100",
+      "10/5 simplifié": "2",
+      "piège +50 % sur 50": "25",
+      "piège : prix sur 100 € après l'aller-retour au même taux": "75"
+    },
+    "pieges": [
+      {
+        "erreur": "prendre le même taux dans l'autre sens : +50 %",
+        "resultat": "75 € au lieu de 100 €"
+      }
+    ]
+  },
+  {
+    "n": "15",
+    "bloc": "Évolution réciproque",
+    "enonce": "Une action perd 75 % de sa valeur. De combien doit-elle monter pour revenir à sa valeur de départ ?",
+    "reponse": "+300 %",
+    "valeur": "3",
+    "etapes": {
+      "coefficient": "0,25",
+      "1 ÷ coefficient": "4",
+      "prix sur 100 € après −75 %": "25",
+      "écart à combler sur 100 €": "75",
+      "75 ÷ 25": "3",
+      "25 × 4": "100",
+      "piège +75 % sur 25": "18,75",
+      "piège : prix sur 100 € après l'aller-retour au même taux": "43,75"
+    },
+    "pieges": [
+      {
+        "erreur": "prendre le même taux dans l'autre sens : +75 %",
+        "resultat": "43,75 € au lieu de 100 €"
+      }
+    ]
+  }
+]
