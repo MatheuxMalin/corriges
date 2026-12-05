@@ -1,7 +1,7 @@
 # Pourcentages sans calculatrice — vérification des 15 exercices
 
 Code de vérification de la vidéo Matheux Malin « Pourcentages sans calculatrice : exercices corrigés (3e, 2de,
-1re) ». Lien de la vidéo : à ajouter à la publication.
+1re) » : https://youtu.be/psQCXk7HT9o
 
 Les exercices sont **originaux**, écrits pour la chaîne, en quatre blocs : prendre un pourcentage, coefficient
 multiplicateur, évolutions successives, évolution réciproque. Aucun énoncé d'examen n'est repris.
